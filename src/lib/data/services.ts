@@ -200,7 +200,7 @@ export const services: Service[] = [
       "Analytics integration",
       "Maintenance documentation",
     ],
-    relatedProjects: ["besson-group"],
+    relatedProjects: ["besson-group", "kixify", "jswipe"],
   },
   {
     slug: "seo-services",

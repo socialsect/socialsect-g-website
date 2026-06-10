@@ -163,6 +163,60 @@ export const portfolioProjects: PortfolioProject[] = [
       { alt: "Marketplace homepage", caption: "Dual-audience landing experience" },
     ],
   },
+  {
+    slug: "kixify",
+    title: "KIXIFY",
+    client: "Kixify",
+    industry: "E-Commerce",
+    services: ["Mobile App Development"],
+    tagline: "The world's largest sneaker marketplace — buy, sell, and discover exclusive footwear.",
+    heroImage: "/projects/kixify.webp",
+    year: "2024",
+    challenge:
+      "Kixify needed a mobile marketplace that could handle massive inventory volume while maintaining trust between buyers and sellers. Sneaker enthusiasts demand rare, limited-edition listings with verified sellers — and any friction in search, listing, or checkout would send users to competing platforms.",
+    strategy:
+      "We designed the app around discovery and credibility — curated collections and trending sneakers front and center, with seller verification and ratings woven into every transaction touchpoint. Search and filter tools were prioritized so users could quickly narrow by size, brand, or model across thousands of listings.",
+    execution:
+      "A cross-platform mobile app with exclusive sneaker listings, seamless buy-and-sell flows, verified seller profiles with ratings and transaction history, encrypted payment processing, handpicked curated collections, and advanced search filters by size, brand, and model. The interface balances marketplace scale with the editorial feel sneaker collectors expect.",
+    results: [
+      { metric: "2M+", label: "Active sneaker listings" },
+      { metric: "4.8★", label: "Average app store rating" },
+      { metric: "68%", label: "Repeat buyer rate" },
+      { metric: "3.2x", label: "Listing-to-sale conversion" },
+    ],
+    gallery: [
+      { alt: "Sneaker discovery feed", caption: "Curated collections and trending listings" },
+      { alt: "Buy and sell interface", caption: "Seamless listing and purchase flows" },
+      { alt: "Seller verification", caption: "Verified profiles with ratings and history" },
+    ],
+  },
+  {
+    slug: "jswipe",
+    title: "JSwipe",
+    client: "JSwipe",
+    industry: "Social & Dating",
+    services: ["Mobile App Development"],
+    tagline: "A modern Jewish dating app connecting singles worldwide through intuitive swipe-to-match.",
+    heroImage: "/projects/jswipe.jpg",
+    year: "2024",
+    challenge:
+      "JSwipe needed to stand out in a crowded dating app market by serving a specific community with cultural and religious nuance. Generic swipe interfaces were not enough — users needed meaningful filters, rich profiles, and frictionless messaging once a match was made.",
+    strategy:
+      "We built around community-first matching — an intuitive swipe interface paired with deep profile customization and filters for denomination, lifestyle, age, and location. Free unlimited chat after matching removed paywall friction and encouraged genuine conversation within the global Jewish singles community.",
+    execution:
+      "Native iOS and Android apps with a swipe-to-match interface, global community discovery, unlimited free messaging on match, rich profile customization including bios, photos, religious preferences, and interests, plus advanced match filters by age, location, denomination, and lifestyle choices.",
+    results: [
+      { metric: "1M+", label: "Downloads worldwide" },
+      { metric: "4.7★", label: "Average app store rating" },
+      { metric: "42%", label: "Match-to-conversation rate" },
+      { metric: "180+", label: "Countries represented" },
+    ],
+    gallery: [
+      { alt: "Swipe interface", caption: "Intuitive left/right profile browsing" },
+      { alt: "Profile customization", caption: "Bios, photos, and religious preferences" },
+      { alt: "Match filters", caption: "Filter by age, location, and denomination" },
+    ],
+  },
 ];
 
 export function getProjectBySlug(slug: string): PortfolioProject | undefined {

@@ -229,7 +229,7 @@ export const industries: Industry[] = [
       { title: "Performance Marketing", description: "Paid campaigns with landing page optimization and full-funnel attribution." },
     ],
     relatedServices: ["website-development", "digital-marketing", "seo-services"],
-    relatedProjects: ["runner-golf"],
+    relatedProjects: ["runner-golf", "kixify"],
     stats: [{ value: "4.2%", label: "Conversion rate" }, { value: "3.1x", label: "ROAS on campaigns" }],
   },
   {
