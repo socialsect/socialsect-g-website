@@ -3,7 +3,7 @@ import { FAQ, Testimonial } from "./types";
 export const homeHero = {
   headline: "We build digital systems that drive measurable growth.",
   subheadline:
-    "SocialSect is a digital growth partner for businesses that need more than a website — they need strategy, execution, and results.",
+    "SocialSect is a digital growth partner for businesses that need more than a website , they need strategy, execution, and results.",
   cta: "Schedule a Consultation",
   secondaryCta: "View Our Work",
 };
@@ -17,7 +17,7 @@ export const whySocialSect = [
   {
     title: "Full-Stack Capability",
     description:
-      "Websites, applications, SEO, and marketing under one roof — eliminating the coordination tax of managing multiple vendors.",
+      "Websites, applications, SEO, and marketing under one roof , eliminating the coordination tax of managing multiple vendors.",
   },
   {
     title: "Measurable Outcomes",
@@ -98,7 +98,7 @@ export const insights = [
     slug: "seo-content-clusters-guide",
     title: "Building Content Clusters That Actually Rank",
     category: "SEO",
-    excerpt: "Topic clusters are not a buzzword — they are a structural approach to dominating search intent in your market.",
+    excerpt: "Topic clusters are not a buzzword , they are a structural approach to dominating search intent in your market.",
     date: "2025-04-28",
     readTime: "8 min",
   },
@@ -116,7 +116,7 @@ export const faqs: FAQ[] = [
   {
     question: "What makes SocialSect different from a typical agency?",
     answer:
-      "We are a digital growth partner, not a vendor. That means we start with your business objectives — leads, revenue, market positioning — and work backward to the right combination of websites, applications, SEO, and marketing. We do not sell packages. We build systems.",
+      "We are a digital growth partner, not a vendor. That means we start with your business objectives , leads, revenue, market positioning , and work backward to the right combination of websites, applications, SEO, and marketing. We do not sell packages. We build systems.",
   },
   {
     question: "What industries do you work with?",

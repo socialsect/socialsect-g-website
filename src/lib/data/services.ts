@@ -9,7 +9,7 @@ export const services: Service[] = [
     description:
       "We design and develop websites that establish authority, communicate value clearly, and convert qualified visitors into leads.",
     overview:
-      "Your website is often the first substantive interaction a prospect has with your business. We build sites that reflect the caliber of your work — fast, accessible, strategically structured, and engineered to support your growth objectives. Every page serves a purpose. Every interaction moves the visitor closer to action.",
+      "Your website is often the first substantive interaction a prospect has with your business. We build sites that reflect the caliber of your work , fast, accessible, strategically structured, and engineered to support your growth objectives. Every page serves a purpose. Every interaction moves the visitor closer to action.",
     benefits: [
       {
         title: "Conversion Architecture",
@@ -76,7 +76,7 @@ export const services: Service[] = [
     description:
       "We build web applications that solve operational bottlenecks, digitize workflows, and create scalable product experiences.",
     overview:
-      "When off-the-shelf software falls short, custom web applications bridge the gap between your business logic and your users' needs. We architect secure, maintainable platforms — from client portals and internal dashboards to full-scale SaaS products — with the same strategic rigor we bring to every engagement.",
+      "When off-the-shelf software falls short, custom web applications bridge the gap between your business logic and your users' needs. We architect secure, maintainable platforms , from client portals and internal dashboards to full-scale SaaS products , with the same strategic rigor we bring to every engagement.",
     benefits: [
       {
         title: "Purpose-Built Logic",
@@ -143,7 +143,7 @@ export const services: Service[] = [
     description:
       "We develop mobile applications that deliver consistent experiences, drive engagement, and support your growth strategy on iOS and Android.",
     overview:
-      "Mobile is no longer optional for businesses that need to stay accessible, responsive, and competitive. We build apps that serve real business functions — client communication, field operations, booking systems, product delivery — with the performance and polish users expect from premium brands.",
+      "Mobile is no longer optional for businesses that need to stay accessible, responsive, and competitive. We build apps that serve real business functions , client communication, field operations, booking systems, product delivery , with the performance and polish users expect from premium brands.",
     benefits: [
       {
         title: "Platform Strategy",
@@ -208,9 +208,9 @@ export const services: Service[] = [
     shortTitle: "SEO",
     tagline: "Organic visibility built on technical precision and strategic content.",
     description:
-      "We improve search rankings through technical optimization, content strategy, and authority building — not shortcuts that risk your domain.",
+      "We improve search rankings through technical optimization, content strategy, and authority building , not shortcuts that risk your domain.",
     overview:
-      "Sustainable SEO requires more than keyword stuffing and backlink schemes. We audit your technical foundation, identify high-intent opportunities, and build content systems that attract qualified traffic over time. Our approach aligns search strategy with your actual business goals — leads, revenue, and market positioning.",
+      "Sustainable SEO requires more than keyword stuffing and backlink schemes. We audit your technical foundation, identify high-intent opportunities, and build content systems that attract qualified traffic over time. Our approach aligns search strategy with your actual business goals , leads, revenue, and market positioning.",
     benefits: [
       {
         title: "Technical SEO",
@@ -275,9 +275,9 @@ export const services: Service[] = [
     shortTitle: "Marketing",
     tagline: "Paid and organic channels orchestrated around measurable growth.",
     description:
-      "We design and manage digital marketing programs that generate qualified leads and measurable return — across search, social, email, and display.",
+      "We design and manage digital marketing programs that generate qualified leads and measurable return , across search, social, email, and display.",
     overview:
-      "Effective digital marketing is not about being everywhere. It is about being precisely where your buyers are, with messaging that resonates and tracking that proves value. We build integrated campaigns that connect awareness to conversion, with budgets allocated to channels that deliver — and cut from those that do not.",
+      "Effective digital marketing is not about being everywhere. It is about being precisely where your buyers are, with messaging that resonates and tracking that proves value. We build integrated campaigns that connect awareness to conversion, with budgets allocated to channels that deliver , and cut from those that do not.",
     benefits: [
       {
         title: "Channel Strategy",

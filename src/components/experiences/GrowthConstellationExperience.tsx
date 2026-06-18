@@ -236,7 +236,7 @@ export function GrowthConstellationExperience({
           ))}
         </g>
       </svg>
-      <p className="sr-only">Move pointer to energize nodes. Signals flow from the core — building an integrated system.</p>
+      <p className="sr-only">Move pointer to energize nodes. Signals flow from the core , building an integrated system.</p>
     </div>
   );
 }

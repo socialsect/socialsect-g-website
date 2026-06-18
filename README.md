@@ -1,6 +1,6 @@
 # SocialSect Website
 
-Production website for SocialSect — a digital growth partner.
+Production website for SocialSect , a digital growth partner.
 
 ## Tech Stack
 

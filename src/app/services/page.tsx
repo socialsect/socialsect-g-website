@@ -7,7 +7,7 @@ import { services } from "@/lib/data/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Website development, web applications, mobile apps, SEO, and digital marketing — integrated digital growth services from SocialSect.",
+    "Website development, web applications, mobile apps, SEO, and digital marketing , integrated digital growth services from SocialSect.",
 };
 
 export default function ServicesPage() {
@@ -16,7 +16,7 @@ export default function ServicesPage() {
       <PageHero
         label="Services"
         title="Integrated capabilities for digital growth"
-        description="Every service we offer connects to a business outcome — leads, revenue, market positioning. We do not sell siloed deliverables."
+        description="Every service we offer connects to a business outcome , leads, revenue, market positioning. We do not sell siloed deliverables."
         cta={{ label: "Schedule a Consultation", href: "/contact" }}
       />
 

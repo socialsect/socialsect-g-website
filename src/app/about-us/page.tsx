@@ -18,7 +18,7 @@ export default function AboutUsPage() {
       <PageHero
         label="About Us"
         title="The people behind the work"
-        description="We are strategists, designers, engineers, and growth specialists united by one belief — digital should drive measurable business growth."
+        description="We are strategists, designers, engineers, and growth specialists united by one belief , digital should drive measurable business growth."
         secondaryCta={{ label: "About the Company", href: "/about-company" }}
       />
 

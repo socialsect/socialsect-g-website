@@ -64,7 +64,7 @@ export default function HomePage() {
           <SectionHeader
             label="What We Do"
             title="Digital systems built for growth"
-            description="We combine strategy, design, development, and marketing into integrated growth systems — not disconnected deliverables."
+            description="We combine strategy, design, development, and marketing into integrated growth systems , not disconnected deliverables."
             className="mb-16"
           />
           <ServicesNetworkExperience>
@@ -88,7 +88,7 @@ export default function HomePage() {
           <SectionHeader
             label="Industries"
             title="Deep experience across sectors"
-            description="Your industry context shapes every decision we make — from compliance requirements to buyer behavior."
+            description="Your industry context shapes every decision we make , from compliance requirements to buyer behavior."
             className="mb-16"
           />
           <IndustriesNetworkExperience slugs={featuredIndustries.map((i) => i.slug)}>

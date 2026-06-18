@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     },
   },
   title: {
-    default: "SocialSect — Digital Growth Partner",
+    default: "SocialSect , Digital Growth Partner",
     template: "%s | SocialSect",
   },
   description:
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "SocialSect",
-    title: "SocialSect — Digital Growth Partner",
+    title: "SocialSect , Digital Growth Partner",
     description:
       "We help businesses build, grow, and scale through strategic digital systems.",
     images: [{ url: "/logo.png", alt: "SocialSect" }],

@@ -1,10 +1,10 @@
 import { TeamMember } from "./types";
 
 export const aboutStory = {
-  headline: "Built on the belief that digital should drive growth — not just exist.",
+  headline: "Built on the belief that digital should drive growth , not just exist.",
   content: [
     "SocialSect was founded when we saw a pattern: businesses investing in digital presence without seeing proportional returns. Beautiful websites that did not convert. SEO campaigns that generated traffic but not leads. Marketing spend with no attribution.",
-    "We started SocialSect to close that gap. Not as another agency selling deliverables, but as a growth partner accountable for outcomes. Our team combines strategic consulting discipline with full-stack execution capability — strategy, design, development, SEO, and marketing under one roof.",
+    "We started SocialSect to close that gap. Not as another agency selling deliverables, but as a growth partner accountable for outcomes. Our team combines strategic consulting discipline with full-stack execution capability , strategy, design, development, SEO, and marketing under one roof.",
     "Today, we work with businesses across healthcare, fintech, real estate, SaaS, and professional services. Every engagement is shaped by the same principle: digital infrastructure should be measured by the growth it produces.",
   ],
 };
@@ -12,7 +12,7 @@ export const aboutStory = {
 export const mission = {
   headline: "Our Mission",
   statement:
-    "To help businesses build digital systems that generate measurable growth — through strategy, craftsmanship, and accountability.",
+    "To help businesses build digital systems that generate measurable growth , through strategy, craftsmanship, and accountability.",
 };
 
 export const values = [
@@ -64,12 +64,12 @@ export const aboutProcess = [
 
 export const team: TeamMember[] = [
   {
-    name: "Vinayak Sharma",
+    name: "Rayansh Singh",
     role: "Founder & CEO",
     bio: "Leads strategy and client partnerships. 12+ years building digital products and growth systems for B2B and healthcare companies.",
   },
   {
-    name: "Priya Mehta",
+    name: "Rhea Sharma",
     role: "Head of Design",
     bio: "Directs visual systems and UX across all engagements. Former design lead at a Series B SaaS company.",
   },
@@ -83,14 +83,19 @@ export const team: TeamMember[] = [
     role: "Director of Growth",
     bio: "Leads SEO and digital marketing strategy. Background in performance marketing for fintech and professional services.",
   },
+  {
+    name: "Faraz Mirza",
+    role: "Director of Development",
+    bio: "Leads development and engineering. Background in building scalable web applications and cloud solutions.",
+  }
 ];
 
 export const companyOverview = {
   headline: "A growth partner built for long-term business outcomes.",
   content: [
-    "SocialSect operates as a full-capability digital growth partner — combining strategy, design, engineering, SEO, and marketing into integrated systems rather than disconnected vendor deliverables.",
+    "SocialSect operates as a full-capability digital growth partner , combining strategy, design, engineering, SEO, and marketing into integrated systems rather than disconnected vendor deliverables.",
     "We structure engagements around measurable outcomes: lead volume, conversion rates, organic visibility, and revenue attribution. Every project begins with diagnosis, follows a transparent delivery process, and ends with performance tracking.",
-    "Our client base spans regulated industries and competitive markets where digital credibility directly impacts revenue — healthcare, legal, fintech, real estate, SaaS, and professional services.",
+    "Our client base spans regulated industries and competitive markets where digital credibility directly impacts revenue , healthcare, legal, fintech, real estate, SaaS, and professional services.",
   ],
 };
 
@@ -106,7 +111,7 @@ export const companyFacts = [
 export const whyClients = [
   {
     title: "One Partner, Full Capability",
-    description: "Strategy, design, development, SEO, and marketing — no vendor coordination overhead.",
+    description: "Strategy, design, development, SEO, and marketing , no vendor coordination overhead.",
   },
   {
     title: "Industry Experience",

@@ -7,7 +7,7 @@ import { portfolioProjects } from "@/lib/data/portfolio";
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "Selected work from SocialSect — digital growth projects across healthcare, fintech, SaaS, real estate, and e-commerce.",
+    "Selected work from SocialSect , digital growth projects across healthcare, fintech, SaaS, real estate, and e-commerce.",
 };
 
 export default function PortfolioPage() {

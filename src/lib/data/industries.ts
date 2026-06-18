@@ -110,7 +110,7 @@ export const industries: Industry[] = [
     slug: "saas-technology",
     title: "SaaS & Technology",
     shortDescription: "Product experiences and growth systems for software companies.",
-    heroHeadline: "From MVP to scale — digital infrastructure for technology companies that sell on product merit.",
+    heroHeadline: "From MVP to scale , digital infrastructure for technology companies that sell on product merit.",
     challenges: [
       { title: "Product-Led vs. Sales-Led Tension", description: "Self-service and enterprise sales require different digital experiences." },
       { title: "Onboarding Friction", description: "Complex products lose users in the first session if onboarding is not engineered." },
@@ -176,7 +176,7 @@ export const industries: Industry[] = [
     heroHeadline: "Digital presence for manufacturers whose products deserve better than a PDF catalog.",
     challenges: [
       { title: "Complex Product Catalogs", description: "Thousands of SKUs with technical specifications require structured digital presentation." },
-      { title: "Long Sales Cycles", description: "B2B buyers research extensively before requesting quotes — your site must educate." },
+      { title: "Long Sales Cycles", description: "B2B buyers research extensively before requesting quotes , your site must educate." },
       { title: "Distributor Coordination", description: "Multi-channel distribution requires consistent product data across partner sites." },
       { title: "Global Reach", description: "International buyers need localized content, currencies, and compliance information." },
     ],
@@ -259,7 +259,7 @@ export const industries: Industry[] = [
     shortDescription: "Project showcases and bid systems for builders who compete on reputation.",
     heroHeadline: "Digital tools for construction firms where portfolio quality wins contracts.",
     challenges: [
-      { title: "Portfolio Presentation", description: "Project photography and case studies are your most persuasive sales tool — most sites bury them." },
+      { title: "Portfolio Presentation", description: "Project photography and case studies are your most persuasive sales tool , most sites bury them." },
       { title: "Bid Process Inefficiency", description: "Manual bid submissions and document exchange slow project acquisition." },
       { title: "Subcontractor Coordination", description: "Communication gaps between GCs, subs, and clients create costly delays." },
       { title: "Local Market Competition", description: "Regional builders compete for the same municipal and commercial contracts." },
@@ -303,7 +303,7 @@ export const industries: Industry[] = [
     challenges: [
       { title: "Visual-First Expectations", description: "Your website must look as good as the services you provide." },
       { title: "Booking Friction", description: "Complex scheduling with multiple providers and services creates abandonment." },
-      { title: "Client Retention", description: "One-time visitors are common — rebooking systems and loyalty programs drive lifetime value." },
+      { title: "Client Retention", description: "One-time visitors are common , rebooking systems and loyalty programs drive lifetime value." },
       { title: "Social Proof Integration", description: "Reviews, before/after galleries, and influencer content must be central, not peripheral." },
     ],
     solutions: [
@@ -324,7 +324,7 @@ export const industries: Industry[] = [
     challenges: [
       { title: "Two-Sided Marketplace Complexity", description: "Employers and candidates need distinct experiences on shared infrastructure." },
       { title: "Credential Verification", description: "Manual verification processes do not scale and create placement risk." },
-      { title: "Employer Brand Competition", description: "Top talent has options — your platform must communicate opportunity clearly." },
+      { title: "Employer Brand Competition", description: "Top talent has options , your platform must communicate opportunity clearly." },
       { title: "Pipeline Visibility", description: "Recruiters need real-time dashboards, not spreadsheet tracking." },
     ],
     solutions: [
@@ -346,7 +346,7 @@ export const industries: Industry[] = [
       { title: "Delivery Platform Dependence", description: "Third-party apps take 15–30% per order and own the customer relationship." },
       { title: "Menu Management", description: "Seasonal changes, pricing updates, and dietary information must sync everywhere instantly." },
       { title: "Reservation Optimization", description: "Empty tables during peak hours signal booking system failures." },
-      { title: "Local Discovery", description: "New diners find restaurants through search and maps — not foot traffic alone." },
+      { title: "Local Discovery", description: "New diners find restaurants through search and maps , not foot traffic alone." },
     ],
     solutions: [
       { title: "Direct Ordering Systems", description: "Online ordering with pickup and delivery that bypasses third-party fees." },

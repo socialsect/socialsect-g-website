@@ -64,7 +64,7 @@ export function ContactForm({ variant = "full", source }: ContactFormProps) {
       return (
         <div className="rounded border border-white/20 bg-white/5 p-6">
           <p className="text-body-sm text-white">
-            Thank you — we&apos;ll get back to you within one business day.
+            Thank you , we&apos;ll get back to you within one business day.
           </p>
         </div>
       );

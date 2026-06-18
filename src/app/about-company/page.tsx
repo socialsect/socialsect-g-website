@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: "About the Company",
   description:
-    "Learn how SocialSect operates — our mission, process, capabilities, and the business principles behind our digital growth partnerships.",
+    "Learn how SocialSect operates , our mission, process, capabilities, and the business principles behind our digital growth partnerships.",
 };
 
 export default function AboutCompanyPage() {
@@ -24,7 +24,7 @@ export default function AboutCompanyPage() {
       <PageHero
         label="About the Company"
         title="Strategy. Execution. Accountability."
-        description="SocialSect is a digital growth partner for businesses that need more than deliverables — they need measurable results."
+        description="SocialSect is a digital growth partner for businesses that need more than deliverables , they need measurable results."
         secondaryCta={{ label: "About Us", href: "/about-us" }}
       />
 
